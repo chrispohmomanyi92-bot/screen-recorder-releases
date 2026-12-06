@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen Recorder Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+/* Layout: one readable column, a short recording-dot masthead, sections in plain order */
+:root {
+  --bg: #fbfafa; --fg: #1e1f26; --muted: #5d5f6b; --rule: #e6e2e2; --accent: #c92f32; --panel: #f3eeee;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17181d; --fg: #ececf1; --muted: #a3a5b1; --rule: #2c2d35; --accent: #ff6b6e; --panel: #202128; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17181d; --fg: #ececf1; --muted: #a3a5b1; --rule: #2c2d35; --accent: #ff6b6e; --panel: #202128; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--body); }
+.wrap { max-width: 42rem; margin: 0 auto; padding-block: 3rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 0.5rem; }
+.dot { width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 3px solid var(--fg); display: grid; place-items: center; flex: none; }
+.dot::after { content: ""; width: 0.95rem; height: 0.95rem; border-radius: 50%; background: var(--accent); }
+h1 { font: 600 clamp(1.7rem, 5vw, 2.2rem)/1.15 var(--display); margin: 0; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 2rem; }
+h2 { font: 600 1.2rem/1.3 var(--display); margin: 2.2rem 0 0.5rem; text-wrap: balance; }
+p, li { max-width: 65ch; }
+ul { padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+.summary { background: var(--panel); border-left: 3px solid var(--accent); padding: 1rem 1.2rem; border-radius: 0 6px 6px 0; }
+.summary p { margin: 0; }
+a { color: var(--accent); }
+strong { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header><span class="dot" aria-hidden="true"></span><h1>Screen Recorder Privacy Policy</h1></header>
+  <p class="meta">For the Android app Screen Recorder (com.chrispoh.screenrecorder). Last updated 2 December 2026.</p>
+
+  <div class="summary"><p><strong>In short:</strong> your recordings and edited videos stay on your phone. The app has no accounts and doesn't upload your videos. The free version shows ads from Google AdMob, which collects some device data to show and measure ads. Subscriptions are handled by Google Play.</p></div>
+
+  <h2>Your recordings</h2>
+  <p>Screen recordings, microphone audio, drawings and edited videos are saved only on your phone, in its Movies folder. Screen Recorder doesn't send them to us or to anyone else. A video leaves your phone only when you choose to share it with another app.</p>
+  <p>The screen and microphone are only captured while a recording is in progress, which you start yourself and which Android shows with a notification.</p>
+
+  <h2>Tap markers (accessibility service)</h2>
+  <p>If you switch on the optional "Screen Recorder tap markers" service, Android tells the app which button or item you tapped and where it is on the screen, so the app can draw a ring there while you record. The service doesn't read, save or send any text or screen content, doesn't act on your behalf, and does nothing when you're not recording. You can switch it off any time in Settings &gt; Accessibility.</p>
+
+  <h2>Ads</h2>
+  <p>The free version shows an ad when a video export starts, using Google AdMob. To show and measure ads, the Google Mobile Ads SDK may collect:</p>
+  <ul>
+    <li>your device's advertising ID and other device identifiers</li>
+    <li>approximate location, worked out from your IP address</li>
+    <li>information about how ads are shown and interacted with, and crash and performance data</li>
+  </ul>
+  <p>Where the law requires it, such as in the EEA and the UK, the app asks for your consent before personalised ads are shown. You can change your choice at any time from Privacy choices in the app's menu. You can also reset or delete your advertising ID in your phone's Google settings. Google's use of this data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+  <h2>Ad-free subscription</h2>
+  <p>If you buy the Ad-free subscription, the purchase is processed by Google Play. We don't receive your payment details. The app only asks Google Play whether your subscription is active, and saves the answer on your phone.</p>
+
+  <h2>Updates</h2>
+  <p>The Google Play version gets updates from Google Play and doesn't contact any other server to check for them.</p>
+
+  <h2>Data we hold</h2>
+  <p>We don't run servers for this app and hold no personal data about you. There's no account to delete. Uninstalling the app removes its settings; your saved videos stay in your Movies folder until you delete them.</p>
+
+  <h2>Children</h2>
+  <p>Screen Recorder isn't directed at children under 13, and we don't knowingly collect data from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about privacy, write to the developer contact email shown on Screen Recorder's Google Play listing.</p>
+</div>
+</body>
+</html>
